@@ -9,6 +9,9 @@ A Windows program that watches the market, runs trading strategies with pretend 
 - Windows may warn you that the publisher is unknown, because the file has no Windows publisher signature.
 - The setup file's SHA-256 fingerprint is on the [release page](../../releases/latest).
 
+## Use it with your own AI app
+On the AI Models tab you can connect the Claude desktop app or OpenAI's desktop app. The AI can then help you design a strategy, fill in its settings and back test it. It cannot trade, start a strategy, or see your accounts and sign-ins. What it reads goes to the company that runs it.
+
 ## Updates
 MCP Trader checks this page once a day. When there is a new version, it shows an Update button. It only installs updates signed by the seller, and never while the market is open. Your strategies, history and sign-ins stay as they are.
 
