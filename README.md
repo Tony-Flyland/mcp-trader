@@ -8,7 +8,7 @@ A program for Windows and Mac that watches the market, runs trading strategies w
 | Windows, 64-bit | **[Setup file for Windows](../../releases/latest/download/MCP-Trader-Setup.exe)** |
 | Mac, Apple silicon or Intel, macOS 13.5 or newer | **[MCP Trader for Mac](../../releases/latest/download/MCP-Trader-Mac.zip)** |
 
-- You need a license key from the seller, and your own Robinhood sign-in. The same kind of key works on both.
+- You need your own Robinhood sign-in. Paper trading, back tests and 1 saved strategy are free. A license key adds real money and as many strategies as you like. The same kind of key works on both.
 - The SHA-256 fingerprints are on the [release page](../../releases/latest).
 
 ### Windows
@@ -20,7 +20,7 @@ The Mac version is new. Tell the seller if something does not work.
 2. Drag it into your **Applications** folder, and open it from there.
 3. The first time, your Mac says it could not check the app, because it is not registered with Apple. Press **Done**, not Move to Trash.
 4. Open **System Settings**, then **Privacy & Security**. Scroll down to the message about MCP Trader, press **Open Anyway** and confirm. You only do this once.
-5. MCP Trader opens in your browser. Enter your license key on the Controls tab, then sign in on the Brokers tab.
+5. MCP Trader opens in your browser. Sign in on the Brokers tab. If you have a license key, enter it on the Controls tab.
 
 - The Mac may tell you that a background item was added when you turn on the automatic start. That is the watcher.
 - A Mac with its lid closed usually sleeps, and nothing is watched while it does.
