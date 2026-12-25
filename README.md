@@ -1,19 +1,36 @@
 # MCP Trader
 
-A Windows program that watches the market, runs trading strategies with pretend money, and tests them on past years. It can also trade real money, which is off until you turn it on yourself.
+A program for Windows and Mac that watches the market, runs trading strategies with pretend money, and tests them on past years. It can also trade real money, which is off until you turn it on yourself.
 
 ## Download
-**[Download the setup file](../../releases/latest/download/MCP-Trader-Setup.exe)** for 64-bit Windows.
+| Your computer | Download |
+|---|---|
+| Windows, 64-bit | **[Setup file for Windows](../../releases/latest/download/MCP-Trader-Setup.exe)** |
+| Mac, Apple silicon or Intel, macOS 13.5 or newer | **[MCP Trader for Mac](../../releases/latest/download/MCP-Trader-Mac.zip)** |
 
-- You need a license key from the seller, and your own Robinhood sign-in.
-- Windows may warn you that the publisher is unknown, because the file has no Windows publisher signature.
-- The setup file's SHA-256 fingerprint is on the [release page](../../releases/latest).
+- You need a license key from the seller, and your own Robinhood sign-in. The same kind of key works on both.
+- The SHA-256 fingerprints are on the [release page](../../releases/latest).
+
+### Windows
+Run the setup file. Windows may warn you that the publisher is unknown, because the file has no Windows publisher signature.
+
+### Mac
+The Mac version is new. Tell the seller if something does not work.
+1. Open the downloaded zip file. You get an app named **MCP Trader**.
+2. Drag it into your **Applications** folder, and open it from there.
+3. The first time, your Mac says it could not check the app, because it is not registered with Apple. Press **Done**, not Move to Trash.
+4. Open **System Settings**, then **Privacy & Security**. Scroll down to the message about MCP Trader, press **Open Anyway** and confirm. You only do this once.
+5. MCP Trader opens in your browser. Enter your license key on the Controls tab, then sign in on the Brokers tab.
+
+- The Mac may tell you that a background item was added when you turn on the automatic start. That is the watcher.
+- A Mac with its lid closed usually sleeps, and nothing is watched while it does.
+- To remove it, press **Get ready to remove** on the Controls tab, then drag the app to the Trash.
 
 ## Use it with your own AI app
 On the AI Models tab you can connect the Claude desktop app or OpenAI's desktop app. The AI can then help you design a strategy, fill in its settings and back test it. It cannot trade, start a strategy, or see your accounts and sign-ins. What it reads goes to the company that runs it.
 
 ## Updates
-MCP Trader checks this page once a day. When there is a new version, it shows an Update button. It only installs updates signed by the seller, and never while the market is open. Your strategies, history and sign-ins stay as they are.
+MCP Trader checks this page once a day, and you can check any time on the Controls tab. When there is a new version, it shows an Update button. It only installs updates signed by the seller, and never while the market is open. Your strategies, history and sign-ins stay as they are.
 
 ## Before you use real money
 Options can lose everything you paid for them. Pretend and past results do not show what will happen next. This is a tool, not financial advice. MCP Trader is independent and is not connected to or approved by Robinhood or any other broker.
