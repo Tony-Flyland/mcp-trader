@@ -27,7 +27,7 @@ The Mac version is new. Tell the seller if something does not work.
 - To remove it, press **Get ready to remove** on the Controls tab, then drag the app to the Trash.
 
 ## Use it with your own AI app
-On the AI Models tab you can connect the Claude desktop app or OpenAI's desktop app. The AI can then see and do almost everything you can in MCP Trader: your strategies, trades, account values, stock lists, back tests, paper trading and the watcher. Only you can turn real money on, type in keys and passwords, and connect AI apps. What it reads goes to the company that runs it. If you connected one before version 1.7.0, press Connect again to allow this.
+On the AI Models tab you can connect the Claude desktop app, OpenAI's desktop app, Google's Antigravity (Gemini) or Grok Build. The AI can then see and do almost everything you can in MCP Trader: your strategies, trades, account values, stock lists, back tests, paper trading and the watcher. Only you can turn real money on, type in keys and passwords, and connect AI apps. What it reads goes to the company that runs it. If you connected one before version 1.7.0, press Connect again to allow this.
 
 ## Updates
 MCP Trader checks this page once a day, and you can check any time on the Controls tab. When there is a new version, it shows an Update button. It only installs updates signed by the seller, and never while the market is open. Your strategies, history and sign-ins stay as they are.
